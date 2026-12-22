@@ -1,2 +1,11 @@
-# web-technologies-lab
-Laboratory works on web technologies
+# Web Technologies Lab
+
+Це навчальний репозиторій для виконання лабораторних робіт.
+
+## Лабораторна робота №1
+
+Тема: Основи роботи з GitHub.
+
+## Автор
+
+Решетняк Марія, група 6.04.186.010.23.2
